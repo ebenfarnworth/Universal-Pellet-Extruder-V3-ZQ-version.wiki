@@ -39,3 +39,14 @@ Add a large zip-tie around the CR-10's carriage and the whole extruder housing t
 
 Connect the tube funnel and support pole to feed the hopper
 
+Attached a pace of wire with an 8mm loop in the end to your stepper motor that works with the lenth of your feed tube
+
+![](https://github.com/ebenfarnworth/Universal-Pellet-Extruder-V3-ZQ-version/blob/master/DSC06804.JPG)
+
+Bolt the stepper motor to the stirrer mount then glue the mount into
+
+![](https://github.com/ebenfarnworth/Universal-Pellet-Extruder-V3-ZQ-version/blob/master/DSC06797.JPG)
+
+Put it all together, gluing in place the holder onto the funnel. Then ajusting the stepper height to bet the wire look in the hopper to rotate at just the right place about 2mm back from the bras upright bars inside the hopper.
+
+![](https://github.com/ebenfarnworth/Universal-Pellet-Extruder-V3-ZQ-version/blob/master/DSC06804.JPG)
