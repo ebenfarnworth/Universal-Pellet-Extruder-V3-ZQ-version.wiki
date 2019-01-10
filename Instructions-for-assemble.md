@@ -25,6 +25,8 @@ Attach the coupling to the stepper motor
 
 Insert the screw, heating chamber and nozzle (add some layers of insulation before attaching this to the printer).
 
+![](https://github.com/ebenfarnworth/Universal-Pellet-Extruder-V3-ZQ-version/blob/master/DSC06752.JPG)
+
 Add the right heat sink cooling fan
 
 Add the plastic hopper cover you made earlier
