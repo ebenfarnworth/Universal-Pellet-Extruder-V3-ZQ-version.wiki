@@ -1,10 +1,10 @@
 Here I will start a list of different PET plastics that I have used and the settings that worked for me using this extruder. Contributions are welcome.
 
-Brand            Type         temperature   Print Speed mm/sec
+Brand     |       Type     |    temperature  | Print Speed mm/sec
 
-Nongfu       still water          280           12
+Nongfu   |    still water    |      280      |     12
 
-Wahaha       "         "          " "           ""
+Wahaha    |   "         "     |     " "    |       ""
 
 
 
